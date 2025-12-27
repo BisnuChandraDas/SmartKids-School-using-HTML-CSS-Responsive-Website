@@ -1,0 +1,98 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+.quicksand-Quicksand {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    background-color: #fff;
+    padding: 20px 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Logo Section - Left Alignment */
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;  
+
+.logo-img {
+    height: 45px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 900;
+    color: #1a1a1a;
+}
+
+/* Navigation - Exactly in Center */
+.nav-menu {
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    flex: 2; }
+
+.nav-item {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Colors matching your image */
+.home { color: #FFA500; }       
+.about { color: #0099FF; }      
+.facilities { color: #00CCCC; }  
+.admission { color: #8A70FF; }   
+
+/* Action Section - Right Alignment */
+.action-section {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1; 
+}
+
+.contact-btn {
+    background-color: #FFA500;
+    color: white;
+    padding: 12px 40px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(255, 165, 0, 0.3);
+}
+
+
+@media (max-width: 900px) {
+    .nav-menu {
+        display: none; 
+    }
+    .container {
+        padding: 0 20px;
+    }
+}
