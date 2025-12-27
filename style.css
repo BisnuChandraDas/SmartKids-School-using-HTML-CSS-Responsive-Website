@@ -38,7 +38,7 @@
     align-items: center;
     gap: 12px;
     flex: 1;  
-
+}
 .logo-img {
     height: 45px;
 }
@@ -96,3 +96,156 @@
         padding: 0 20px;
     }
 }
+
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif; 
+}
+
+.hero-section {
+    padding: 80px 0;
+    background-color: #fcfcfc;
+    overflow: hidden;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    gap: 50px;
+}
+
+/* Content Area */
+.hero-content {
+    flex: 1.2;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+    line-height: 1.1;
+    font-weight: 700;  
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+.highlight-orange { color: #FFA500; }
+.highlight-blue { color: #00AEEF; }
+
+.hero-content p {
+    font-size: 19px;
+    font-weight: 500;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    max-width: 520px;
+}
+
+.enroll-btn {
+    display: inline-block;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 18px 45px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.enroll-btn:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Image/Graphic Area */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    z-index: 1;
+}
+
+.image-wrapper img {
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+
+/* Background Shapes matching Screenshot_3 */
+.bg-shape {
+    position: absolute;
+    bottom: 0;
+    width: 50%;
+    height: 85%;
+    border-radius: 120px 120px 40px 40px;
+    z-index: 1;
+}
+
+.blue-shape {
+    background-color: #00AEEF;
+    left: 0;
+}
+
+.orange-shape {
+    background-color: #FFA500;
+    right: 0;
+}
+
+/* --- Responsive Views --- */
+
+/* Tablet (iPad/Large Tablets) */
+@media (max-width: 1024px) {
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    .hero-container {
+        gap: 30px;
+    }
+}
+
+/* Mobile (Phones) */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column; /* Content top, Image bottom */
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        margin: 0 auto 30px;
+        font-size: 17px;
+    }
+
+    .hero-image {
+        margin-top: 50px;
+    }
+    
+    .image-wrapper {
+        max-width: 320px;
+    }
+    
+    .bg-shape {
+        height: 80%;
+    }
+}
+ 
